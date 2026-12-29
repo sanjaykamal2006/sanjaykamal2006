@@ -1,6 +1,10 @@
+<img align="right" src="./assets/binary-pfp.png" width="220" alt="Sanjay Kamal S — Binary Art" />
+
 # About Me:
 Building fast, real-time web apps that solve everyday problems. <br>Currently shipping **[LOOP](https://loop-app.runs-on.dev/)** — a purpose-built campus transit platform.<br><br>-  **Stack:** Next.js • TypeScript • Tailwind CSS • Supabase • PostgreSQL<br>-  **Focus:** Mobile-first UX & Real-time systems
 
+
+<br clear="right" />
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_an_droid_here_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sanjaykamal) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sanjaykamal2006@gmail.com) 
