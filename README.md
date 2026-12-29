@@ -1,6 +1,7 @@
+# About Me:
+
 <img align="right" src="./assets/binary-pfp.png" width="220" alt="Sanjay Kamal S — Binary Art" />
 
-# About Me:
 Building fast, real-time web apps that solve everyday problems. <br>Currently shipping **[LOOP](https://loop-app.runs-on.dev/)** — a purpose-built campus transit platform.<br><br>-  **Stack:** Next.js • TypeScript • Tailwind CSS • Supabase • PostgreSQL<br>-  **Focus:** Mobile-first UX & Real-time systems
 
 
